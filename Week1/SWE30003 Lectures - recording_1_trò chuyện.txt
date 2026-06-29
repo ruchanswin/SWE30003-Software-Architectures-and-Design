@@ -1,0 +1,413 @@
+WEBVTT
+
+00:00:07.000 --> 00:00:07.900
+<v Xiaonan Li>
+Will it be difficult?
+
+00:07:30.000 --> 00:07:30.900
+<v Riley Parsons>
+does anyone not have any audio?
+
+00:07:38.000 --> 00:07:38.900
+<v Ibrahim Barmil>
+yes
+
+00:07:44.000 --> 00:07:44.900
+<v Ibrahim Barmil>
+no
+
+00:07:46.000 --> 00:07:46.900
+<v Joshua Tauro>
+i can hear it 
+
+00:07:46.000 --> 00:07:46.900
+<v Avery Flannery>
+I can hear him
+
+00:07:47.000 --> 00:07:47.900
+<v Christopher Brand>
+i can hear him 
+
+00:07:47.000 --> 00:07:47.900
+<v Malcolm Bautista>
+can hear just fine
+
+00:07:49.000 --> 00:07:49.900
+<v Ibrahim Barmil>
+i hear it
+
+00:07:50.000 --> 00:07:50.900
+<v Joby Trigg>
+I can hear
+
+00:07:53.000 --> 00:07:53.900
+<v Bang Huynh>
+I can hear
+
+00:07:55.000 --> 00:07:55.900
+<v Riley Parsons>
+hmm
+
+00:07:57.000 --> 00:07:57.900
+<v Xiaoyi Chen>
+i can hear
+
+00:08:00.000 --> 00:08:00.900
+<v Joshua Tauro>
+leave and rejoin 
+
+00:08:04.000 --> 00:08:04.900
+<v Shushmita Barua>
+When I can hear I can’t see the slide
+
+00:08:14.000 --> 00:08:14.900
+<v Joshua Tauro>
+dont think theres any slides
+
+00:08:20.000 --> 00:08:20.900
+<v Dylan Glenister>
+There are
+
+00:08:21.000 --> 00:08:21.900
+<v Viet Hoang Pham>
+there are
+
+00:17:01.000 --> 00:17:01.900
+<v Mark Richards>
+So do we have to ask you/our tutor a question in the same document where we give you an answer?
+Do you give us the questions we need to answer?
+
+00:18:37.000 --> 00:18:37.900
+<v Mark Richards>
+Okay, thanks 
+
+00:19:02.000 --> 00:19:02.900
+<v Bang Huynh>
+where can we get the book chapter/ research paper for pre-reading ? we just get it from somewhere or you/our tutor will give us ?
+
+00:19:38.000 --> 00:19:38.900
+<v Xiaonan Li>
+So only asking some question in the "<a href="https://swinburne.instructure.com/courses/66780/assignments/686473" target="_blank" rel="noopener noreferrer">https://swinburne.instructure.com/courses/66780/assignments/686473</a>", we don't have to give a basic answer(maybe not right) to it?
+
+00:20:13.000 --> 00:20:13.900
+<v Xiaonan Li>
+Sorry it is ask a question from weekly (week 2) pre-readings
+
+00:20:47.000 --> 00:20:47.900
+<v William Siafalis-Tsiatsios>
+my understanding is we just give a question we don't have to answer our own questions I wouldn't think
+
+00:21:28.000 --> 00:21:28.900
+<v William Siafalis-Tsiatsios>
+I think the answer version would be another question entirely?
+
+00:21:29.000 --> 00:21:29.900
+<v Xiaonan Li>
+Ok, thanks👌 
+
+00:25:43.000 --> 00:25:43.900
+<v Abrar Taslim>
+can i change my tutorial class to a different class that is not full?
+
+00:26:58.000 --> 00:26:58.900
+<v Khanh Toan Nguyen>
+Are we mainly focusing on software designing instead of coding? And final assessment is paper/quiz or coding?
+
+00:28:11.000 --> 00:28:11.900
+<v Abrar Taslim>
+the tutor formed group on first class, can i still change tutorial
+
+00:28:38.000 --> 00:28:38.900
+<v Max Harrison>
+When is the Assignment 1 PDF released?
+
+00:28:42.000 --> 00:28:42.900
+<v Bao Bui>
+Are we going to use UML for the modelling or we can use different languages to design the system/sub-system?
+
+00:29:19.000 --> 00:29:19.900
+<v William Siafalis-Tsiatsios>
+@Max Harrison Earliest Friday and latest next week is what my class was told
+
+00:30:03.000 --> 00:30:03.900
+<v Max Harrison>
+Thanks. @William Siafalis-Tsiatsios 
+
+00:30:08.000 --> 00:30:08.900
+<v Nidula Mallikarachchi>
+Can elaborate more about the Assignment 1,2 and 3. What will be our case study?
+
+00:31:40.000 --> 00:31:40.900
+<v Ibrahim Barmil>
+is there a "wrong question"? what if it is a simple question do we get marked less?
+
+00:31:56.000 --> 00:31:56.900
+<v Bang Huynh>
+do the textbook/ article should be relate to our unit or it can be anything ?
+
+00:35:08.000 --> 00:35:08.900
+<v Stella Davies>
+Is it possible to re-sit the final test if we don't get over 40%?
+
+00:35:32.000 --> 00:35:32.900
+<v Phong Tran>
+is final test is online and open-book?
+
+00:35:53.000 --> 00:35:53.900
+<v Saqib Soomro>
+is it in class or online from anywhere 
+
+00:36:07.000 --> 00:36:07.900
+<v Saqib Soomro>
+final test 
+
+00:36:42.000 --> 00:36:42.900
+<v Alexander Henderson>
+Are the weekly questions due at the start of each week 
+
+00:36:50.000 --> 00:36:50.900
+<v Xiaonan Li>
+So it is open book, online, and it doesn't require us to be on-campus?
+
+00:36:51.000 --> 00:36:51.900
+<v Ibrahim Barmil>
+oh so test will be written online not online MCQ?
+
+00:36:59.000 --> 00:36:59.900
+<v Luke Heron>
+Apologies if you answered this already (joined late), but most of the assessment is reading and answering questions relating to these subjects? 
+
+00:37:13.000 --> 00:37:13.900
+<v William Siafalis-Tsiatsios>
+@Alexander Henderson weekly questions due every tuesday
+
+00:37:17.000 --> 00:37:17.900
+<v Saqib Soomro>
+is it mcqs or short answers
+
+00:37:25.000 --> 00:37:25.900
+<v Nidula Mallikarachchi>
+Can you simply explain what sort of questions we would be given in the final test? Do we have to implement OO Designs or Design patterns when taking the test? 
+
+00:37:51.000 --> 00:37:51.900
+<v Saqib Soomro>
+is it a hurdle test ? 
+
+00:40:41.000 --> 00:40:41.900
+<v Noah Vancam>
+these are all accessible online correct?
+
+00:42:10.000 --> 00:42:10.900
+<v William Siafalis-Tsiatsios>
+not a guarantee but he will try to record every live lecture
+
+00:42:52.000 --> 00:42:52.900
+<v Cat Ater>
+Can't tell which direction that spoon is facing tbh. XD Is the back facing forward, or is the front facing forward. 
+
+00:43:55.000 --> 00:43:55.900
+<v Abrar Taslim>
+sorry if u answered this previously, but can i change tutorial if i was already put in a group in first week.?
+
+00:44:31.000 --> 00:44:31.900
+<v Riley Parsons>
+Did the weekly questions start this week or next week. Sorry if you have already said this I have had a blank
+
+00:44:48.000 --> 00:44:48.900
+<v Avery Flannery>
+the weekly questions are week 2 - week 12
+
+00:45:01.000 --> 00:45:01.900
+<v Riley Parsons>
+thanks @Avery Flannery 
+
+00:45:17.000 --> 00:45:17.900
+<v Jordyn Reese>
+The reading and questions are released 7:30 tonight
+
+00:54:09.000 --> 00:54:09.900
+<v Ashraf Toor>
+q`q1
+
+00:56:43.000 --> 00:56:43.900
+<v Abrar Taslim>
+sorry if u answered this previously, but can i change tutorial if i was already put in a group in first week.?
+
+00:57:14.000 --> 00:57:14.900
+<v Abrar Taslim>
+Thanks
+
+00:58:10.000 --> 00:58:10.900
+<v Jun Han>
+break, re-start at 3.40.
+
+00:59:03.000 --> 00:59:03.900
+<v Avery Flannery>
+While we're on break is there anyone in Class 1-15 who would wanna swap with me (Class 1-10)
+
+01:11:40.000 --> 01:11:40.900
+<v Bing Hao Chuah>
+i would assume the software needs to be functional so testing is probably still necessary
+
+01:31:22.000 --> 01:31:22.900
+<v Ibrahim Barmil>
+woo dilbert 
+
+01:32:44.000 --> 01:32:44.900
+<v Viet Hoang Pham>
+what happens if you messed up the architecture, do you have to rebuild the whole architecture or u need to compromise in some way?
+
+01:34:36.000 --> 01:34:36.900
+<v Viet Hoang Pham>
+so at the very first, the architecture should already have been easily modifiable
+
+01:37:00.000 --> 01:37:00.900
+<v Dhanveer Ramnauth>
+would the non-functional requirements include
+frameworks used (e.g react) and target platforms (e.g android, windows, etc.)?
+
+01:37:37.000 --> 01:37:37.900
+<v Viet Hoang Pham>
+non-functional requirements also include what databases to choose, what hosting ... right?
+
+01:37:54.000 --> 01:37:54.900
+<v Viet Hoang Pham>
+oh okay
+
+01:38:47.000 --> 01:38:47.900
+<v Dhanveer Ramnauth>
+on the slide it says non functional requirements are constraints
+
+01:39:23.000 --> 01:39:23.900
+<v Viet Hoang Pham>
+hmm @Dhanveer Ramnauth I think the frameowrks or target platforms are the results of non-functional requirements
+
+01:49:41.000 --> 01:49:41.900
+<v Viet Hoang Pham>
+How can we quantify in the case of that example
+
+01:52:57.000 --> 01:52:57.900
+<v Lance Kristoffer Lui Lam>
+I dunno about that designing before implementing, I like to put the cart before the horse 😛
+
+01:53:27.000 --> 01:53:27.900
+<v Lance Kristoffer Lui Lam>
+(legally obliged to say this is a joke)
+
+01:53:47.000 --> 01:53:47.900
+<v Khanh Toan Nguyen>
+@Lance Kristoffer Lui Lam Maybe its turned out to be a horse with wings hahaa
+
+01:55:44.000 --> 01:55:44.900
+<v Lance Kristoffer Lui Lam>
+hah, maybe!
+
+01:56:19.000 --> 01:56:19.900
+<v Ibrahim Barmil>
+WOO 2H done thank you very much
+
+01:56:19.000 --> 01:56:19.900
+<v Rany Hakley Hong>
+Thank you sir!
+
+01:56:23.000 --> 01:56:23.900
+<v Riley Parsons>
+thanks
+
+01:56:29.000 --> 01:56:29.900
+<v Stella Davies>
+thank you!
+
+01:56:31.000 --> 01:56:31.900
+<v Lance Kristoffer Lui Lam>
+Thanks for the lecture
+
+01:56:31.000 --> 01:56:31.900
+<v Leya Asmerom>
+are we able to resubmit our answers for the weekly question if its wrong ?
+
+01:56:32.000 --> 01:56:32.900
+<v Avery Flannery>
+Thank you
+
+01:56:32.000 --> 01:56:32.900
+<v Chun Jie Soh>
+Thank you sir
+
+01:56:35.000 --> 01:56:35.900
+<v Chhunheang Chhorn>
+Thanks
+
+01:56:35.000 --> 01:56:35.900
+<v Noah Vancam>
+thanks sir
+
+01:56:35.000 --> 01:56:35.900
+<v Benjamin Lee>
+thank you
+
+01:56:36.000 --> 01:56:36.900
+<v Chhun Hong Lim>
+thank you
+
+01:56:36.000 --> 01:56:36.900
+<v Jordyn Reese>
+Thank you
+
+01:56:38.000 --> 01:56:38.900
+<v Matthew Dumicich>
+thank you!
+
+01:56:39.000 --> 01:56:39.900
+<v Yonghao Xu>
+thank you
+
+01:56:40.000 --> 01:56:40.900
+<v Cat Ater>
+Thank yeee
+
+01:56:40.000 --> 01:56:40.900
+<v Stephen Zeng>
+thank you
+
+01:56:42.000 --> 01:56:42.900
+<v Duy Tan Pham>
+thanks for the lecture!!
+
+01:56:42.000 --> 01:56:42.900
+<v Quoc Huy Vuong>
+thank you!
+
+01:56:46.000 --> 01:56:46.900
+<v William Siafalis-Tsiatsios>
+Thanks sir have a lovely rest of your day!
+
+01:56:46.000 --> 01:56:46.900
+<v Tan Dao>
+thank you~
+
+01:56:46.000 --> 01:56:46.900
+<v Adnan Sayes>
+thanks sir
+
+01:56:50.000 --> 01:56:50.900
+<v Nainika Sharma>
+Thank you sir
+
+01:56:53.000 --> 01:56:53.900
+<v Xiaoyi Chen>
+thank you
+
+01:56:53.000 --> 01:56:53.900
+<v Le Dai Duong Nguyen>
+thank you
+
+01:56:56.000 --> 01:56:56.900
+<v Kaixiang Sheng>
+thank you sir
+
+01:56:59.000 --> 01:56:59.900
+<v Xiaonan Li>
+So Required Pre-Reading for Lecture 2 "Task Descriptions as Functional
+Requirements" is what we are going to read for "<b>Week 2 Submission - ask a question from weekly (week 2) pre-readings" ?</b>
+
